@@ -1,0 +1,5 @@
+typer
+httpx
+rich
+textual
+diskcache
